@@ -1,0 +1,31 @@
+/* Name: Ramsie Murphy */
+/* ID Number: 24-0567-455 */
+
+body {
+  background-color: black;
+  color: white;
+  margin: 0;
+  font-family: 'Libre Baskerville', serif;
+}
+
+.poster {
+  width: 50%;
+  margin-left: 25%;
+  margin-top: 60px;
+  text-align: center;
+}
+
+.poster img {
+  width: 100%;
+  border: 5px solid white;
+}
+
+.poster h1 {
+  text-transform: uppercase;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.poster p {
+  margin-top: 0;
+}
